@@ -22,10 +22,10 @@
       alexaDescription: "Criei esta integração para fazer perguntas abertas à OpenAI pela Alexa. O código roda na AWS Lambda, consulta a web e mantém o contexto enquanto a sessão está aberta.",
       brieflyPill: "DEV · IA e Automação",
       brieflyDescription: "Construí no n8n um fluxo que transforma solicitações vagas em briefings estruturados com OpenAI, revisão humana, refinamento por feedback e histórico de decisões.",
-      videoPipelinePill: "DEV · Agentes de IA",
+      videoPipelinePill: "DEV · Agentes de IA", videoPipelineTitle: "Pipeline de Vídeo com IA", aiAgentsTag: "Agentes de IA",
       videoPipelineDescription: "Coordeno um pipeline de produção de vídeos com agentes de IA no Claude Code: skills e subagentes organizam cada etapa, do roteiro ao vídeo final, e eu reviso o que a IA gera. O conteúdo já passa de 100 mil visualizações somadas nas redes.",
       soMaisUmPill: "DEV · Full-stack · Em produção",
-      soMaisUmDescription: "Trabalho no front-end e na API do Só+1, um produto em produção para organizar futebol amador. Minhas entregas passam pelas áreas de Jogador, Admin e Owner, além de estoque, assinaturas, LGPD e notificações em tempo real.",
+      soMaisUmDescription: "Trabalho no front-end e na API do Só+1, um produto em produção para organizar partidas e quadras de vários esportes. Minhas entregas passam pelas áreas de Jogador, Admin e Owner, além de estoque, assinaturas, LGPD e notificações em tempo real.",
       valenzaDescription: "Desenvolvo uma aplicação para gestão de talhões, atividades e lotes de café. A nova arquitetura usa React e FastAPI, com rastreabilidade pública por QR Code e cobertura automatizada dos fluxos principais.",
       campusDescription: "Criei uma automação que leva pendências do calendário acadêmico para o Notion e reúne dados do Moodle e do Google Drive.",
       leadershipPill: "UX/UI · Liderança", essayProjectTitle: "Redesign da Plataforma de Redação Inteligente",
@@ -36,7 +36,7 @@
       aboutTitle: "Sobre", aboutOne: "Na prática, costumo acompanhar a mesma interface em etapas diferentes. No <strong>SIDAGRO</strong>, começo no Figma e continuo no React. No <strong>Só+1</strong>, minha participação também chega à API.",
       aboutTwo: "Alguns projetos começaram com problemas do meu dia a dia. O <strong>Campus Task Sync</strong> organiza pendências acadêmicas no Notion, e o <strong>Alexa AI Bridge</strong> permite usar a OpenAI pela Alexa sem deixar um computador ligado.",
       toolsTitle: "Ferramentas do dia a dia", aiCloud: "IA e cloud", process: "Processo", automatedTests: "Testes automatizados",
-      contactTitle: "Contato", availability: "Procuro oportunidades de estágio em Engenharia de Software, Produto ou Design.", footerLocation: "Gabriel Soares · Lavras, MG", footerMade: "Feito por mim em HTML e CSS. Publicado no GitHub Pages.",
+      contactTitle: "Contato", availability: "Procuro oportunidades de estágio em Engenharia de Software, Produto ou Design.", footerLocation: "Gabriel Soares · Lavras, MG", footerMade: "Feito por mim em HTML, CSS e JavaScript. Publicado no GitHub Pages.",
       languageStatus: "Idioma alterado para português do Brasil."
     },
     en: {
@@ -59,10 +59,10 @@
       alexaDescription: "I built this integration to ask OpenAI open-ended questions through Alexa. It runs on AWS Lambda, searches the web, and keeps context while the session is open.",
       brieflyPill: "DEV · AI & Automation",
       brieflyDescription: "I built an n8n workflow that turns vague requests into structured briefs with OpenAI, human review, feedback-driven refinement, and a decision history.",
-      videoPipelinePill: "DEV · AI Agents",
+      videoPipelinePill: "DEV · AI Agents", videoPipelineTitle: "AI Video Pipeline", aiAgentsTag: "AI Agents",
       videoPipelineDescription: "I coordinate an AI-agent video production pipeline in Claude Code: skills and subagents organize each step, from script to final video, and I review what the AI produces. The content has passed 100,000 combined views across social platforms.",
       soMaisUmPill: "DEV · Full-stack · Live product",
-      soMaisUmDescription: "I work on the front-end and API of Só+1, a live product for organizing amateur football. My work covers Player, Admin, and Owner areas, as well as inventory, subscriptions, privacy features, and real-time notifications.",
+      soMaisUmDescription: "I work on the front-end and API of Só+1, a live product for organizing matches and courts across multiple sports. My work covers Player, Admin, and Owner areas, as well as inventory, subscriptions, privacy features, and real-time notifications.",
       valenzaDescription: "I develop an application for managing fields, activities, and coffee lots. Its new architecture uses React and FastAPI, with public QR-code traceability and automated coverage for the main workflows.",
       campusDescription: "I built an automation that sends academic calendar tasks to Notion and brings together data from Moodle and Google Drive.",
       leadershipPill: "UX/UI · Leadership", essayProjectTitle: "Essay Platform Redesign",
@@ -73,7 +73,7 @@
       aboutTitle: "About", aboutOne: "In practice, I often follow the same interface through different stages. At <strong>SIDAGRO</strong>, I start in Figma and continue in React. At <strong>Só+1</strong>, my work also reaches the API.",
       aboutTwo: "Some projects started with problems from my own routine. <strong>Campus Task Sync</strong> organizes academic tasks in Notion, while <strong>Alexa AI Bridge</strong> makes OpenAI available through Alexa without leaving a computer running.",
       toolsTitle: "Everyday tools", aiCloud: "AI & cloud", process: "Process", automatedTests: "Automated testing",
-      contactTitle: "Contact", availability: "I'm looking for internship opportunities in Software Engineering, Product, or Design.", footerLocation: "Gabriel Soares · Lavras, MG, Brazil", footerMade: "Built by me with HTML and CSS. Published on GitHub Pages.",
+      contactTitle: "Contact", availability: "I'm looking for internship opportunities in Software Engineering, Product, or Design.", footerLocation: "Gabriel Soares · Lavras, MG, Brazil", footerMade: "Built by me with HTML, CSS, and JavaScript. Published on GitHub Pages.",
       languageStatus: "Language changed to English."
     }
   };
