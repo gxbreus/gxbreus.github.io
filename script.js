@@ -14,6 +14,8 @@
       viewProjects: "Ver projetos", contactMe: "Falar comigo", location: "Lavras, MG, Brasil",
       projectsTitle: "Projetos selecionados", filterLabel: "Filtrar projetos", filterAll: "Todos", mainProject: "Projeto principal",
       sidagroIntro: "O SIDAGRO é o sistema de defesa agropecuária do Instituto Mineiro de Agropecuária. No projeto, trabalho tanto no design das telas quanto na implementação do front-end.",
+      sidagroShot: "Entrada de GTA, a guia de trânsito animal, vinda de outro estado: os dados da consulta ficam travados, e a pessoa corrige só o que estiver errado. Protótipo feito em equipe, com dados fictícios.",
+      sidagroShotAlt: "Tela do SIDAGRO com os dados do destino somente para leitura e, abaixo, o formulário de correção com um campo alterado",
       sidagroDev: "No React, crio componentes e integro as APIs dos módulos de vacinação, arrecadação, produtos e propriedades.",
       sidagroUx: "No Figma, desenho os fluxos e protótipos que servem de base para a implementação.", prototyping: "Prototipagem",
       vistoriaPill: "DEV · Segurança · Em desenvolvimento",
@@ -51,6 +53,8 @@
       viewProjects: "View projects", contactMe: "Get in touch", location: "Lavras, MG, Brazil",
       projectsTitle: "Selected projects", filterLabel: "Filter projects", filterAll: "All", mainProject: "Featured project",
       sidagroIntro: "SIDAGRO is the animal and plant health system used by Instituto Mineiro de Agropecuária. I work on both the interface design and the front-end implementation.",
+      sidagroShot: "Entry of a GTA, Brazil's animal transport permit, issued in another state: data from the lookup stays locked, and the user corrects only what is wrong. Team prototype with fictional data. The interface is in Portuguese.",
+      sidagroShotAlt: "SIDAGRO screen with read-only destination data and, below it, the correction form with one changed field",
       sidagroDev: "In React, I build components and integrate APIs for vaccination, revenue, product, and property modules.",
       sidagroUx: "In Figma, I design the flows and prototypes that guide implementation.", prototyping: "Prototyping",
       vistoriaPill: "DEV · Security · In development",
@@ -99,6 +103,9 @@
     document.querySelectorAll("[data-i18n-aria]").forEach(function(element){
       var key = element.getAttribute("data-i18n-aria");
       if (copy[key]) element.setAttribute("aria-label", copy[key]);
+    });
+    document.querySelectorAll("[data-i18n-alt]").forEach(function(image){
+      image.alt = copy[image.getAttribute("data-i18n-alt")];
     });
     document.querySelectorAll("[data-language-option]").forEach(function(button){
       var active = button.getAttribute("data-language-option") === selectedLanguage;

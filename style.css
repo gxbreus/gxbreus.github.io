@@ -265,6 +265,9 @@ main{ overflow-x:clip; }
 .card-hero-top{ margin-bottom:10px; }
 .card-hero h3{ font-size:1.6rem; font-weight:800; margin-bottom:10px; }
 .card-hero > p{ color:var(--ink-soft); max-width:64ch; margin:0 0 24px; }
+.card-hero-shot{ margin:0 0 24px; max-width:640px; }
+.card-hero-shot img{ display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:12px; }
+.card-hero-shot figcaption{ margin-top:10px; color:var(--ink-faint); font-size:.82rem; }
 .card-hero-split{ display:grid; grid-template-columns:1fr 1fr; gap:28px; padding-top:20px; border-top:1px dashed var(--line); }
 @media (max-width:640px){ .card-hero-split{ grid-template-columns:1fr; } }
 .split-label{
