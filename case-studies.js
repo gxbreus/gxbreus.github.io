@@ -22,4 +22,9 @@
   if(location.hash)requestAnimationFrame(function(){requestAnimationFrame(function(){var target=document.querySelector(location.hash);if(target)target.scrollIntoView();});});
   document.querySelectorAll("[data-language-option]").forEach(function(btn){btn.addEventListener("click",function(){applyLanguage(btn.getAttribute("data-language-option"),true);});});
   var toggle=document.getElementById("themeToggle");if(toggle)toggle.addEventListener("click",function(){var root=document.documentElement;var next=root.getAttribute("data-theme")==="dark"?"light":"dark";root.setAttribute("data-theme",next);try{localStorage.setItem("theme",next);}catch(e){}});
+  // Toca só enquanto aparece na tela; quem prefere menos movimento usa o botão de play.
+  if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var demos=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting)entry.target.play().catch(function(){});else entry.target.pause();});},{threshold:.5});
+    document.querySelectorAll("video[data-demo]").forEach(function(video){demos.observe(video);});
+  }
 })();
