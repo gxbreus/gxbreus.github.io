@@ -35,5 +35,5 @@
 .case-footer{padding:48px 0 70px;display:flex;justify-content:space-between;gap:24px;color:var(--ink-soft)}
 [data-lang-block][hidden]{display:none!important}
 @media(max-width:760px){
-  .case-heading,.case-grid{grid-template-columns:1fr}.case-heading{align-items:start}.facts,.facts-two{grid-template-columns:1fr}.architecture{grid-template-columns:1fr}.architecture span{transform:rotate(90deg)}.case-footer{flex-direction:column}.case-hero,.case-study,.case-footer{width:min(calc(100% - 32px),1040px)}
+  .case-heading,.case-grid{grid-template-columns:1fr}.case-heading{align-items:start}.facts,.facts-two{grid-template-columns:1fr}.architecture{grid-template-columns:1fr}.architecture span{justify-self:center;transform:rotate(90deg)}.case-footer{flex-direction:column}.case-hero,.case-study,.case-footer{width:min(calc(100% - 32px),1040px)}
 }
