@@ -324,3 +324,5 @@ main{ overflow-x:clip; }
   .header-actions{ gap:6px; }
   .resume-link{ display:none; }
 }
+/* O currículo fica no topo em todo tamanho: no cabeçalho ou, no celular, junto dos botões. */
+@media (min-width:421px){ .hero-resume{ display:none; } }

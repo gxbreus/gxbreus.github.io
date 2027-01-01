@@ -18,7 +18,7 @@
       sidagroUx: "No Figma, desenho os fluxos e protótipos que servem de base para a implementação.", prototyping: "Prototipagem",
       vistoriaPill: "DEV · Segurança · Em desenvolvimento",
       vistoriaDescription: "Criei uma ferramenta que testa a segurança e a qualidade de sistemas web e explica cada falha em português simples, com o que fazer para corrigir. Roda no próprio PC, pelo terminal ou por um painel com o andamento ao vivo.",
-      alexaPill: "DEV · IA e Serverless", repositoryLink: "repositório ↗", siteLink: "site ↗", caseStudyLink: "estudo de caso →",
+      alexaPill: "DEV · IA e Serverless", repositoryLink: "repositório ↗", siteLink: "site ↗", betaLink: "versão beta ↗", caseStudyLink: "estudo de caso →",
       alexaDescription: "Criei esta integração para fazer perguntas abertas à OpenAI pela Alexa. O código roda na AWS Lambda, consulta a web e mantém o contexto enquanto a sessão está aberta.",
       brieflyPill: "DEV · IA e Automação",
       brieflyDescription: "Construí no n8n um fluxo que transforma solicitações vagas em briefings estruturados com OpenAI, revisão humana, refinamento por feedback e histórico de decisões.",
@@ -36,7 +36,7 @@
       aboutTitle: "Sobre", aboutOne: "Na prática, costumo acompanhar a mesma interface em etapas diferentes. No <strong>SIDAGRO</strong>, começo no Figma e continuo no React. No <strong>Só+1</strong>, minha participação também chega à API.",
       aboutTwo: "Alguns projetos começaram com problemas do meu dia a dia. O <strong>Campus Task Sync</strong> organiza pendências acadêmicas no Notion, e o <strong>Alexa AI Bridge</strong> permite usar a OpenAI pela Alexa sem deixar um computador ligado.",
       toolsTitle: "Ferramentas do dia a dia", aiCloud: "IA e cloud", process: "Processo", automatedTests: "Testes automatizados",
-      contactTitle: "Contato", availability: "Procuro oportunidades de estágio em Engenharia de Software, Produto ou Design.", footerLocation: "Gabriel Soares · Lavras, MG", footerMade: "Feito por mim em HTML, CSS e JavaScript. Publicado no GitHub Pages.",
+      contactTitle: "Contato", availability: "Procuro oportunidades na área de tecnologia, em qualquer formato: estágio, CLT ou PJ.", footerLocation: "Gabriel Soares · Lavras, MG", footerMade: "Feito por mim em HTML, CSS e JavaScript. Publicado no GitHub Pages.",
       languageStatus: "Idioma alterado para português do Brasil."
     },
     en: {
@@ -55,7 +55,7 @@
       sidagroUx: "In Figma, I design the flows and prototypes that guide implementation.", prototyping: "Prototyping",
       vistoriaPill: "DEV · Security · In development",
       vistoriaDescription: "I created a tool that tests the security and quality of web systems and explains each issue in plain Portuguese, including how to fix it. It runs on the user's own computer, from the terminal or a dashboard with live progress.",
-      alexaPill: "DEV · AI & Serverless", repositoryLink: "repository ↗", siteLink: "site ↗", caseStudyLink: "case study →",
+      alexaPill: "DEV · AI & Serverless", repositoryLink: "repository ↗", siteLink: "site ↗", betaLink: "beta version ↗", caseStudyLink: "case study →",
       alexaDescription: "I built this integration to ask OpenAI open-ended questions through Alexa. It runs on AWS Lambda, searches the web, and keeps context while the session is open.",
       brieflyPill: "DEV · AI & Automation",
       brieflyDescription: "I built an n8n workflow that turns vague requests into structured briefs with OpenAI, human review, feedback-driven refinement, and a decision history.",
@@ -73,7 +73,7 @@
       aboutTitle: "About", aboutOne: "In practice, I often follow the same interface through different stages. At <strong>SIDAGRO</strong>, I start in Figma and continue in React. At <strong>Só+1</strong>, my work also reaches the API.",
       aboutTwo: "Some projects started with problems from my own routine. <strong>Campus Task Sync</strong> organizes academic tasks in Notion, while <strong>Alexa AI Bridge</strong> makes OpenAI available through Alexa without leaving a computer running.",
       toolsTitle: "Everyday tools", aiCloud: "AI & cloud", process: "Process", automatedTests: "Automated testing",
-      contactTitle: "Contact", availability: "I'm looking for internship opportunities in Software Engineering, Product, or Design.", footerLocation: "Gabriel Soares · Lavras, MG, Brazil", footerMade: "Built by me with HTML, CSS, and JavaScript. Published on GitHub Pages.",
+      contactTitle: "Contact", availability: "I'm looking for opportunities in technology, open to internships, full-time roles, and contract work.", footerLocation: "Gabriel Soares · Lavras, MG, Brazil", footerMade: "Built by me with HTML, CSS, and JavaScript. Published on GitHub Pages.",
       languageStatus: "Language changed to English."
     }
   };
